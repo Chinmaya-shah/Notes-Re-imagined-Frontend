@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* stylelint-disable-next-line at-rule-no-unknown */
+@theme {
+  /* Minimalist Monochromatic Palette */
+  --color-primary: #0f172a;
+  --color-primary-light: #334155;
+  --color-primary-dark: #020617;
+  
+  --color-background: #ffffff;
+  
+  /* Text Colors */
+  --color-on-background: #0f172a;
+  --color-on-background-muted: #64748b;
+  --color-on-primary: #ffffff;
+
+  /* Typography */
+  --font-sans: var(--font-inter), sans-serif;
+  --font-manrope: var(--font-manrope), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+  --spacing-xxl: 64px;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+/* Typography Classes */
+.font-label-sm { font-family: var(--font-inter); }
+.font-button { font-family: var(--font-inter); }
+.font-body-md { font-family: var(--font-inter); }
+.font-body-lg { font-family: var(--font-inter); }
+.font-h3 { font-family: var(--font-manrope); }
+.font-h2 { font-family: var(--font-manrope); }
+.font-h1 { font-family: var(--font-manrope); }
+
+.text-label-sm { font-size: 13px; line-height: 1.2; letter-spacing: 0.05em; font-weight: 600; text-transform: uppercase; }
+.text-button { font-size: 15px; line-height: 1; letter-spacing: 0.02em; font-weight: 600; }
+.text-body-md { font-size: 16px; line-height: 1.6; letter-spacing: 0; font-weight: 400; }
+.text-body-lg { font-size: 18px; line-height: 1.7; letter-spacing: 0; font-weight: 400; }
+.text-h3 { font-size: 24px; line-height: 1.3; letter-spacing: -0.01em; font-weight: 600; }
+.text-h2 { font-size: 32px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 700; }
+.text-h1 { font-size: 48px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 800; }
+
+body {
+  background-color: #f8fafc; /* Slight off-white for body background to make pure white cards pop */
+  color: var(--color-on-background);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
